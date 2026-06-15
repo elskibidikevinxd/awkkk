@@ -49,3 +49,15 @@ After skipping the header, the command checks if the score ($4) is less than 60%
 Explanation:
 
 Setting a comma separator, the command filters rows where the third column is "FINAL". It then uses printf to format the output, left-justifying student names and right-justifying their scores.
+Task 5
+Command:
+
+awk -f task5.awk Lab03-data.csv
+
+Result:
+
+Name Low High Average Q06 8 20 14.71 L05 17 50 38.21 WS 2 5 4.21 ... FINAL 116 200 156.86
+
+Explanation:
+
+The script groups rows by assignment name using arrays to track the lowest, highest, and total scores, plus a count. The END block then calculates and prints the summary with averages formatted to two decimal places.
