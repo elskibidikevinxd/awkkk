@@ -61,3 +61,15 @@ Name Low High Average Q06 8 20 14.71 L05 17 50 38.21 WS 2 5 4.21 ... FINAL 116 2
 Explanation:
 
 The script groups rows by assignment name using arrays to track the lowest, highest, and total scores, plus a count. The END block then calculates and prints the summary with averages formatted to two decimal places.
+Task 6
+Command:
+
+awk -f task6.awk Lab03-data.csv
+
+Result:
+
+Name Percent Grade Tomas 82.22 B Diana 62.08 D Andrew 73.69 C Lucia 89.53 B Kenji 86.45 B Chelsey 62.65 D Eliza 84.16 B Shane 93.12 A Noah 63.08 D Ava 81.43 B Maria 79.57 C Priya 71.04 C Jackson 78.64 C Sam 72.90 C
+
+Explanation:
+
+The script uses two arrays indexed by student name to track total earned points and maximum possible points. It calculates each student's percentage and uses an if/else chain to assign and print their final letter grade.
