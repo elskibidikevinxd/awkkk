@@ -73,3 +73,15 @@ Name Percent Grade Tomas 82.22 B Diana 62.08 D Andrew 73.69 C Lucia 89.53 B Kenj
 Explanation:
 
 The script uses two arrays indexed by student name to track total earned points and maximum possible points. It calculates each student's percentage and uses an if/else chain to assign and print their final letter grade.
+Task 7
+Command:
+
+./run.sh Lab03-data.csv
+
+Result:
+
+Name Percent Grade Andrew 73.69 C Ava 81.43 B Chelsey 62.65 D Diana 62.08 D Eliza 84.16 B Jackson 78.64 C Kenji 86.45 B Lucia 89.53 B Maria 79.57 C Noah 63.08 D Priya 71.04 C Sam 72.90 C Shane 93.12 A Tomas 82.22 B
+
+Explanation:
+
+The Bash script takes a filename as an argument to run task6.awk. It keeps the header row at the top while sorting the student rows alphabetically, and finally deletes any temporary files.
