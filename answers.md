@@ -24,3 +24,15 @@ Result:
 Explanation:
 
 Using a comma separator, student names are stored as unique keys in the seen array to automatically filter out duplicates. The END block then prints the total count of unique students.
+Task 3
+Command:
+
+awk -F',' '$3=="FINAL"{printf "%-10s %3s\n",$1,$4}' Lab03-data.csv
+
+Result:
+
+Jackson 169 Kenji 162 Shane 193 Noah 116 Lucia 200 Priya 159 Andrew 123 Diana 152 Maria 152 Eliza 141 Tomas 163 Sam 152 Ava 172 Chelsey 142
+
+Explanation:
+
+Setting a comma separator, the command filters rows where the third column is "FINAL". It then uses printf to format the output, left-justifying student names and right-justifying their scores.
