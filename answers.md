@@ -32,6 +32,19 @@ awk -F',' '$3=="FINAL"{printf "%-10s %3s\n",$1,$4}' Lab03-data.csv
 Result:
 
 Jackson 169 Kenji 162 Shane 193 Noah 116 Lucia 200 Priya 159 Andrew 123 Diana 152 Maria 152 Eliza 141 Tomas 163 Sam 152 Ava 172 Chelsey 142
+Task 4
+Command:
+
+awk -F',' 'NR>1 && $4<0.6*$5{count++} END{print count}' Lab03-data.csv
+
+Result:
+
+50
+
+Explanation:
+
+After skipping the header, the command checks if the score ($4) is less than 60% of the maximum value ($5). If true, it increments a counter, and the END block prints the total number of failing scores.
+
 
 Explanation:
 
