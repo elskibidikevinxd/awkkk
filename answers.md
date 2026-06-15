@@ -85,3 +85,15 @@ Name Percent Grade Andrew 73.69 C Ava 81.43 B Chelsey 62.65 D Diana 62.08 D Eliz
 Explanation:
 
 The Bash script takes a filename as an argument to run task6.awk. It keeps the header row at the top while sorting the student rows alphabetically, and finally deletes any temporary files.
+Bonus
+Command:
+
+awk -f task6.awk Lab03-data.csv
+
+Result:
+
+CLASS 77.18
+
+Explanation:
+
+The script sums up every student's percentage and tracks the total number of students. In the END block, it divides the total percentage by the student count to calculate and print the class average formatted to two decimal places.
